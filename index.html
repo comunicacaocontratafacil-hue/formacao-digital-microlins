@@ -93,6 +93,15 @@ h1 em.s{font-size:1.08em;text-transform:none}
 .abre-cta{display:flex;justify-content:center;align-items:center;gap:34px;flex-wrap:wrap;margin-top:40px}
 .abre-cta .hero-preco{text-align:left}
 
+
+/* ícones */
+.ic{width:1em;height:1em;display:block}
+.pil-ic{display:grid;place-items:center;width:84px;height:84px;border-radius:22px;margin-top:40px;background:linear-gradient(145deg,rgba(0,102,255,.35),rgba(92,225,255,.08));border:1px solid rgba(92,225,255,.4);color:var(--acento-2);box-shadow:0 0 40px rgba(0,102,255,.25)}
+.pil-ic .ic{width:46px;height:46px}
+.pilar h3{margin-top:26px}
+.stack li .ok{width:52px;height:52px;border-radius:14px}
+.stack li .ok .ic{width:28px;height:28px}
+
 /* faixa manifesto */
 .faixa{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--fundo-2);padding:clamp(80px,12vh,140px) 0;overflow:hidden}
 .faixa p{font-family:var(--display);font-size:clamp(2.4rem,6vw,5.4rem);font-weight:800;line-height:1.02;letter-spacing:-.035em;max-width:16ch}
@@ -148,7 +157,7 @@ h1 em.s{font-size:1.08em;text-transform:none}
 .oferta .indice{text-align:center}
 .stack{max-width:880px;margin:0 auto;border:1px solid rgba(92,225,255,.22);border-radius:26px;overflow:hidden;background:rgba(5,7,13,.6)}
 .stack li{list-style:none;display:flex;align-items:center;gap:22px;padding:28px clamp(24px,4vw,44px);border-bottom:1px solid var(--linha);font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:500}
-.stack li .ok{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(92,225,255,.12);display:grid;place-items:center;color:var(--acento-2);font-weight:700}
+.stack li .ok{flex:none;width:52px;height:52px;border-radius:14px;background:rgba(92,225,255,.12);display:grid;place-items:center;color:var(--acento-2);font-weight:700}
 .stack li small{display:block;font-size:.8em;color:var(--cinza);font-weight:400;margin-top:4px}
 .stack li .badge{margin-left:auto;flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--fundo);background:var(--acento-2);padding:7px 12px;border-radius:100px;font-weight:700}
 .stack li.total{list-style:none;border-bottom:0;font-weight:400;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px clamp(24px,4vw,44px);font-family:var(--mono);font-size:clamp(1rem,1.6vw,1.2rem);color:var(--cinza);letter-spacing:.06em}
@@ -222,6 +231,12 @@ footer{position:relative;z-index:3;border-top:1px solid var(--linha);padding:44p
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-mkt" viewBox="0 0 24 24"><path d="M3 10v4h3l7 5V5L6 10H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9.2a4 4 0 0 1 0 5.6M18.6 6.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-ia" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="10" y="10" width="4" height="4" rx=".8" fill="currentColor"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+<symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 8 6.5 3.5h3.8L7.3 8M10.8 8l3-4.5h3.8L14.6 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.2 11.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v9.5A1.5 1.5 0 0 1 19 17H9.5L5 20.5V17h0a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 5 4.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 7.2l1.1 2.4 2.4 1.1-2.4 1.1L12 14.2l-1.1-2.4-2.4-1.1 2.4-1.1z" fill="currentColor"/></symbol>
+</defs></svg>
 <div id="progresso"></div>
 
 <header class="topo">
@@ -284,25 +299,25 @@ footer{position:relative;z-index:3;border-top:1px solid var(--linha);padding:44p
     <div class="pilares">
       <article class="pilar reveal">
         <div class="topo-p"><span>01 / MICROLINS</span><span class="tag base">FORMAÇÃO</span></div>
-        <div><h3>Marketing Digital</h3>
+        <div><span class="pil-ic"><svg class="ic" aria-hidden="true"><use href="#i-mkt"/></svg></span><h3>Marketing Digital</h3>
         <p>Os módulos de Marketing Digital da Microlins: a base para atrair clientes, posicionar uma marca e vender pela internet.</p></div>
         <span class="num">01</span>
       </article>
       <article class="pilar reveal">
         <div class="topo-p"><span>02 / MICROLINS</span><span class="tag base">FORMAÇÃO</span></div>
-        <div><h3>Inteligência Artificial</h3>
+        <div><span class="pil-ic"><svg class="ic" aria-hidden="true"><use href="#i-ia"/></svg></span><h3>Inteligência Artificial</h3>
         <p>Os módulos de IA da Microlins: como usar inteligência artificial para trabalhar mais rápido e entregar mais.</p></div>
         <span class="num">02</span>
       </article>
       <article class="pilar reveal">
         <div class="topo-p"><span>03 / PRESENCIAL</span><span class="tag">BÔNUS</span></div>
-        <div><h3>CapCut</h3>
+        <div><span class="pil-ic"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><h3>CapCut</h3>
         <p>Encontros presenciais para editar vídeos com cara profissional — Reels, anúncios e conteúdo para redes sociais.</p></div>
         <span class="num">03</span>
       </article>
       <article class="pilar reveal">
         <div class="topo-p"><span>04 / PRESENCIAL</span><span class="tag">BÔNUS</span></div>
-        <div><h3>Claude</h3>
+        <div><span class="pil-ic"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Claude</h3>
         <p>Encontros presenciais com o Claude, a IA da Anthropic: textos, roteiros, ideias e análises em minutos.</p></div>
         <span class="num">04</span>
       </article>
@@ -347,10 +362,10 @@ footer{position:relative;z-index:3;border-top:1px solid var(--linha);padding:44p
     <span class="indice reveal">// A OFERTA</span>
     <h2 class="titulo reveal">Tudo isso <em class="s">junto</em></h2>
     <ul class="stack reveal">
-      <li><span class="ok">✓</span><div>Formação em Marketing Digital<small>Módulos Microlins</small></div></li>
-      <li><span class="ok">✓</span><div>Formação em Inteligência Artificial<small>Módulos Microlins</small></div></li>
-      <li><span class="ok">✓</span><div>Formação em CapCut<small>Encontros presenciais</small></div><span class="badge">BÔNUS</span></li>
-      <li><span class="ok">✓</span><div>Formação em Claude<small>Encontros presenciais</small></div><span class="badge">BÔNUS</span></li>
+      <li><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-mkt"/></svg></span><div>Formação em Marketing Digital<small>Módulos Microlins</small></div></li>
+      <li><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-ia"/></svg></span><div>Formação em Inteligência Artificial<small>Módulos Microlins</small></div></li>
+      <li><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><div>Formação em CapCut<small>Encontros presenciais</small></div><span class="badge">BÔNUS</span></li>
+      <li><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><div>Formação em Claude<small>Encontros presenciais</small></div><span class="badge">BÔNUS</span></li>
       <li class="total"><span>PACOTE COMPLETO · 4 MESES</span><s>R$ 5.997</s></li>
     </ul>
     <div class="preco reveal">
